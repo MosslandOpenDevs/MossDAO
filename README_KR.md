@@ -70,7 +70,7 @@ Agora에는 내장 AI 레이어가 있습니다. 이는 종료된 **MAIT(Mosslan
 > 아래는 **실험(Experimental)** 단계의 AI 시스템(모스랜드 "Labs")입니다. 공식 제품이 아니며 거버넌스 효력이 없습니다 — 구속력을 갖는 것은 Agora에서의 사람 MOC 보유자 투표뿐입니다. 기능과 가용성이 변경될 수 있습니다.
 
 - **Algora** — 아카이브된 다중 에이전트 거버넌스 연구 플랫폼. 정기 보고서 생성은 2026년 9월 2일 종료되었으며, 발행된 보고서는 기록으로 보존됩니다 ([algora.moss.land](https://algora.moss.land/) · [GitHub](https://github.com/MosslandOpenDevs/Algora))
-- **AO (Agentic Orchestrator)** — AI 에이전트 스웜을 발산 → 수렴 → 계획 사이클로 구동해, 라이브 시그널로부터 소프트웨어를 제안·구축하는 멀티에이전트 오케스트레이션 엔진 ([ao.moss.land](https://ao.moss.land/) · [GitHub](https://github.com/MosslandOpenDevs/agentic-orchestrator))
+- **AO (Agentic Orchestrator)** — AI 에이전트 스웜을 발산 → 수렴 → 계획 사이클로 구동해, 라이브 시그널로부터 소프트웨어를 제안·구축하는 멀티에이전트 오케스트레이션 엔진. 유료 모델 생성은 2026년 12월 6일 중지되었으며, 토론은 로컬 모델로만 이어지고 새 계획은 승격되지 않습니다 ([ao.moss.land](https://ao.moss.land/) · [GitHub](https://github.com/MosslandOpenDevs/agentic-orchestrator))
 
 ## MOC 토큰 및 멤버십
 
