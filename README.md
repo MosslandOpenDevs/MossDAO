@@ -70,7 +70,7 @@ Agora has a built-in AI layer — the capabilities of the former **MAIT (Mosslan
 > The following are **experimental** AI systems (Mossland "Labs"). They are not official products and carry no governance authority — only human MOC-holder votes on Agora are binding. Features and availability may change.
 
 - **Algora** — Archived multi-agent governance research platform. Scheduled report generation stopped on September 2, 2026; published reports remain available as records ([algora.moss.land](https://algora.moss.land/) · [GitHub](https://github.com/MosslandOpenDevs/Algora))
-- **AO (Agentic Orchestrator)** — A multi-agent orchestration engine that runs a swarm of AI agents through a divergence → convergence → planning cycle to propose and build software from live signals ([ao.moss.land](https://ao.moss.land/) · [GitHub](https://github.com/MosslandOpenDevs/agentic-orchestrator))
+- **AO (Agentic Orchestrator)** — A multi-agent orchestration engine that runs a swarm of AI agents through a divergence → convergence → planning cycle to propose and build software from live signals. Paid-model generation stopped on December 6, 2026; debates continue on a local model only and no new plans are promoted ([ao.moss.land](https://ao.moss.land/) · [GitHub](https://github.com/MosslandOpenDevs/agentic-orchestrator))
 
 ## MOC Token & Membership
 
