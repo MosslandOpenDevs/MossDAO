@@ -116,3 +116,7 @@ MIP는 모스랜드 생태계의 변경을 제안하는 공식 메커니즘입�
 ## 변경 이력
 
 거버넌스 업데이트 이력은 [CHANGELOG_KR.md](CHANGELOG_KR.md)를 참조하세요.
+
+---
+
+작성 방식: **AI 보조 · 사람 검토** (2026년 12월 MOSS.AO 소개 수정분) · [AI 생성 콘텐츠 표시 정책 v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)

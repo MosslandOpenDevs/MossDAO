@@ -116,3 +116,7 @@ The previous governance model (v0.3, 2022) based on Discourse and Snapshot is pr
 ## Changelog
 
 See [CHANGELOG.md](CHANGELOG.md) for the history of governance updates.
+
+---
+
+Authoring: **AI-assisted · human-reviewed** (the December 2026 MOSS.AO update) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
